@@ -1,3 +1,11 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     struct TreeNode *left;
+ *     struct TreeNode *right;
+ * };
+ */
 
 void solve(struct TreeNode* root, int* sum, int* cnt, int* ans) {
     int lc = 0, ls = 0, rc = 0, rs = 0;
