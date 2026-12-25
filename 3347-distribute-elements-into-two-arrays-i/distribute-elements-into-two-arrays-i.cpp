@@ -7,9 +7,7 @@ public:
         l1.push_back(nums[0]);
         l2.push_back(nums[1]);
         for(int i=2 ; i<n ; i++){
-            int n1=l1.size();
-            int n2=l2.size();
-            if(l1[n1-1]>l2[n2-1]){
+            if(l1.back()>l2.back()){
                 l1.push_back(nums[i]);
             }
             else{
